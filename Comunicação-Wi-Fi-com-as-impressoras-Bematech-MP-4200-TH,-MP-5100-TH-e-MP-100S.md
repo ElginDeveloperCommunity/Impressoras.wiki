@@ -8,7 +8,7 @@ Ante de efetuar a configuração é preciso verificar se sua impressora possui a
 Essa configuração será feita pelo UserSoftware, disponível apenas para o sistema operacional Windows. 
 Ele pode ser baixado clicando neste link:
 https://github.com/ElginDeveloperCommunity/Impressoras/tree/master/Impressoras%20de%20Recibo/Utilit%C3%A1rios
-
+<br><br/>
 
 Após estar com o User Software instalado corretamente, siga os seguintes passos: 
 
@@ -20,12 +20,13 @@ Após estar com o User Software instalado corretamente, siga os seguintes passos
 6. Uma impressão contendo todos os dados da impressora na rede, tais como IP da impressora, o SSID e a Senha serão emitidos;
 7. Agora que a impressora está conectada ao Wi-Fi e com um IP configurado, para efetuar o teste de impressão, vá novamente na guia "Configuração", selecione a opção "Wireless" e informe o IP retornado na impressão de configuração, clicando em "Aplicar";
 8. Retirar o cabo USB da impressora e efetue uma nova impressão das configurações (item 5). Caso o procedimento corra bem, a impressora irá imprimir novamente as configurações, indicando que está conectada e comunicando corretamente.
+<br><br/>
 
 
 
 Qualquer dúvida, é só nos chamar no chat exclusivo Elgin Developers Community:
 https://elginbematech.com.br/chamado
 
-Abraço e até a próxima,
-Suporte aos Desenvolvedores
+Abraço e até a próxima,<br><br/>
+Suporte aos Desenvolvedores<p><p/>
 Elgin Developers Community
