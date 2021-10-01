@@ -1,1 +1,0 @@
-Seja bem vindo! Nessas páginas iremos tratar de assuntos das impressoras não fiscais, fiscais e de etiquetas da Elgin e Bematech.
