@@ -2,9 +2,7 @@
 
 Para a instalação da **impressora i8** no **Windows 11** siga o passo a passo no vídeo a seguir:
 
-`[![Thumb Instalaçao Impressora i8 no Windows 11]()]()`
-
-<a href="https://www.youtube.com/watch?v=NrXCAp70yk8" target="_blank"><img src="https://img.youtube.com/vi/NrXCAp70yk8/0.jpg" ></img></a>
+`[![Thumb Instalaçao Impressora i8 no Windows 11](https://img.youtube.com/vi/NrXCAp70yk8/0.jpg)](https://www.youtube.com/watch?v=NrXCAp70yk8)`
 
 # Impressora i9 Full
 
