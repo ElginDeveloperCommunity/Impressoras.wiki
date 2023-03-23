@@ -22,7 +22,7 @@ Primeiramente é preciso instalar o software [PLUninstallV1.01.04.exe](https://g
 
 
 ## 2 Instalar Driver Impressora
-Depois disso é preciso instalar o driver PL conforme o modelo da [I9 utilizada](https://github.com/ElginDeveloperCommunity/Impressoras/tree/master/Impressoras%20N%C3%A3o%20Fiscais/Elgin/i9/Firmware)<br><br>
+Depois disso é preciso instalar o driver PL conforme o modelo da I9 utilizada<br><br>
 <img src="https://user-images.githubusercontent.com/78883867/160114201-a46b1eb0-9bfc-428c-ba9a-fd97146834d8.jpeg" alt="seta-botao-instalar" width="300"/>
 
 ## 3 Verificar Gerenciados de Dispositivos
