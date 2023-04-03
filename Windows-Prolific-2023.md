@@ -37,12 +37,15 @@
 ![image](https://user-images.githubusercontent.com/78883867/229385854-623ad4d3-a40a-4f4f-bc88-d50ac4791d3e.png)
 
 * Selecione a Impressora e a porta COM que aparece no gerenciador de dispositivos e clique em `OK`
+
 ![image](https://user-images.githubusercontent.com/78883867/229385924-391650a9-2a74-4f9d-9f40-cd12743f41a7.png)
 
 * Clique em `Teste de conexão`
+
 ![image](https://user-images.githubusercontent.com/78883867/229385945-c1db5796-3278-4807-92b0-7aae7e2f534b.png)
 
 * Se aparecer uma message box com a mensagem "Conexão bem sucedida", parabéns, você atualizou o seu windows profilic com sucesso.
+
 ![image](https://user-images.githubusercontent.com/78883867/229385958-c6bd6bed-b212-4492-a0d7-27c3c944400b.png)
 
 
@@ -50,15 +53,19 @@
 
 * Execute o Elgin Utility
 * Selecione a Impressora como Porta COM
+
 ![image](https://user-images.githubusercontent.com/78883867/229386000-a683038d-26b0-4c99-92a1-df6582da0139.png)
 
 * Selecione o botão `Configurações avançadas`
+
 ![image](https://user-images.githubusercontent.com/78883867/229386024-060ebdbb-c142-437e-9824-975ce1aa3027.png)
 
 * Uma nova janela será aberta, agora selecione `Configurações Porta USB`
+
 ![image](https://user-images.githubusercontent.com/78883867/229386055-39dff193-4625-4df8-ae1a-c9030a90cefd.png)
 
 * Outra janela será aberta, selecione a opção `USB` e clique em `Configurações`
+
 ![image](https://user-images.githubusercontent.com/78883867/229386068-0145a3e0-fa1d-40d4-899c-a52f6d626563.png)
 
 * Você irá ouvir um beep da impressora e uma message box dirá `Configurado com sucesso. Reinicie a impressora`
@@ -66,6 +73,7 @@
 
 * Desligue e ligue a impressora para que ela seja reiniciada
 * Observando no Gerenciador de Dispositivos, você vai perceber que a impressora já vai estar alterada para a aba `Controlador USB (barramento serial universal)`
+
 ![image](https://user-images.githubusercontent.com/78883867/229386091-e006327e-f70d-4823-b3bb-f73799dd8b26.png)
 
 
@@ -79,9 +87,11 @@
 ![image](https://user-images.githubusercontent.com/78883867/229386119-be51e355-14cb-45a5-8b6a-a15343339ab5.png)
 
 * A sua impressora já deve aparecer nas opções, selecione a impressora
+
 ![image](https://user-images.githubusercontent.com/78883867/229386137-a025ce18-4fd1-498e-90ae-da92d6b043f2.png)
 
 * Clique em `Imprimir página de teste`
+
 ![image](https://user-images.githubusercontent.com/78883867/229386155-82e18a71-87d3-4618-8279-baddeccbb88d.png)
 
 
