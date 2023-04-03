@@ -51,7 +51,7 @@
 
 ## Mudar Impressora para Porta USB
 
-* Execute o Elgin Utility
+* Execute o [Elgin Utility](https://github.com/ElginDeveloperCommunity/Impressoras/tree/master/Impressoras%20N%C3%A3o%20Fiscais/Elgin/i9/Utilit%C3%A1rios)
 * Selecione a Impressora como Porta COM
 
 ![image](https://user-images.githubusercontent.com/78883867/229386000-a683038d-26b0-4c99-92a1-df6582da0139.png)
