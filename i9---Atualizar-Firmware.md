@@ -1,6 +1,12 @@
 ## ALERTA!
 **_Atenção! Esse processo deve ser realizado apenas por assistencias técnicas credenciadas ou Técnicos credenciados. Caso seja realizado por conta propria, e venha causar defeito no equipamento, o mesmo não será coberto pela garantia de fábrica!_**
 
+Caso queira acionar uma assistencia tecnica mais para realizar o processo, [Clique Aqui](https://www.elgin.com.br/assistencia-tecnica) e faça uma pesquisa preenchendo como "Automação", estado e cidade!
+
+![image](https://github.com/ElginDeveloperCommunity/Impressoras/assets/19579349/f93b27cd-f535-4312-8767-652592e95c04)
+
+
+
 # IDENTIFICAÇÃO DO MODELO
 
 O primeiro passo é identificar qual o modelo da impressora, pois existe a i9 e a i9 Full
