@@ -48,6 +48,13 @@
 
 ![image](https://user-images.githubusercontent.com/78883867/229385958-c6bd6bed-b212-4492-a0d7-27c3c944400b.png)
 
+**Atenção! Caso não consiga localizar a impressora pelo utility, utilizando o driver prolific, refaça o procedimento anterior, mas dessa vez selecionando o driver nativo da Microsoft chamado DISPOSITIVO SERIAL USB**
+
+![image](https://github.com/ElginDeveloperCommunity/Impressoras/assets/19579349/548dbed3-0471-4481-a6df-694d32813d58)
+
+Com a mudança, a impressora irá subir com esse nome em portas COM, aí só acessar novamente pelo utility e tentar trocar para comunicação USB
+
+![image](https://github.com/ElginDeveloperCommunity/Impressoras/assets/19579349/85acaa8e-0de2-4125-8115-de0d8b581ef4)
 
 ## Mudar Impressora para Porta USB
 
@@ -76,14 +83,6 @@
 * Observando no Gerenciador de Dispositivos, você irá perceber que a impressora estará na a aba `Controlador USB (barramento serial universal)`
 
 ![image](https://user-images.githubusercontent.com/78883867/229386091-e006327e-f70d-4823-b3bb-f73799dd8b26.png)
-
-Atenção! Caso não consiga localizar a impressora pelo utility, utilizando o driver prolific, refaça o procedimento anterior, mas dessa vez selecionando o driver nativo da Microsoft chamado DISPOSITIVO SERIAL USB
-
-![image](https://github.com/ElginDeveloperCommunity/Impressoras/assets/19579349/548dbed3-0471-4481-a6df-694d32813d58)
-
-Com a mudança, a impressora irá subir com esse nome em portas COM, aí só acessar novamente pelo utility e tentar trocar para comunicação USB
-
-![image](https://github.com/ElginDeveloperCommunity/Impressoras/assets/19579349/85acaa8e-0de2-4125-8115-de0d8b581ef4)
 
 
 ## Teste da Impressora por Spooler
