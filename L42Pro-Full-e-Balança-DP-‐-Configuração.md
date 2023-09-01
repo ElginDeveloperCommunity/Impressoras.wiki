@@ -12,6 +12,8 @@ A configuração é a mesma realizada entre a impressora L42DT e as balanças da
 
 Segue abaixo um video ensinando a configuração, que serve tanto para o combo L42DT x balança DP, quanto para o combo L42Pro Full x Balança DP
 
-Assista no Youtube: https://www.youtube.com/watch?v=E1cVHV96gmU&t=1508s
+Assista no YouTube: https://www.youtube.com/watch?v=E1cVHV96gmU&t=1508s
 
 _**Atenção!!! A impressora L42PRO (versão antiga), não tem atualização para funcionar com nenhuma balança, portanto não deve ser recomendada para esta finalidade.**_
+
+A nova BALANÇA DP30T precisa ser atualizada para funcionar corretamente, ela deve ter o firmware: “PW125” ou superior. Estamos elaborando um documento que explica passo a passo como atualizar, por enquanto se o cliente tiver dúvidas sobre como atualizar, pode acionar o nosso suporte.
