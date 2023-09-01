@@ -1,8 +1,8 @@
 A impressora L42PRO FULL já está funcionando com as nossas balanças, a seguir estão os requisitos:
 
-O firmware deve ser: V10.02.85D ou superior. Ele está disponível [Clicando Aqui!](https://d2u2qhufg0q9tn.cloudfront.net/assets/arquivos/manual_32c69365-1128-4451-b2d7-dd16d4a5282b_L42PF_V10.02.85D.ext4) 
+O firmware deve ser: V10.02.85D ou superior. Ele está disponível [Clicando Aqui!](https://github.com/ElginDeveloperCommunity/Impressoras/tree/master/Impressoras%20de%20Etiqueta/Elgin/L42PRO%20FULL/Firmware) 
 
-O software de carga de produtos “GERENCIADOR L42”, DEVE SER A VERSÃO 1.5.1 (GerenciadorL42DT_Full_1.5.1.exe) ou superior, disponível no link do Wetransfer: https://we.tl/t-tbSpH7rMxz
+O software de carga de produtos “GERENCIADOR L42”, DEVE SER A VERSÃO 1.5.1 (GerenciadorL42DT_Full_1.5.1.exe) ou superior, disponível [clicando aqui!](https://github.com/ElginDeveloperCommunity/Impressoras/blob/master/Impressoras%20de%20Etiqueta/Elgin/L42PRO%20FULL/Utilit%C3%A1rios/GerenciadorL42PRO_Full_1.5.1.exe)
 
 IMPORTANTE: Nesta versão “ 1.5.1 ” a carga de produtos na impressora somente é feita pela USB. Estamos trabalhando para que na próxima versão seja possível também utilizar a porta Ethernet.
 
