@@ -41,8 +41,12 @@ Algumas observações:
 .
 .
 .
+
+
 alias: usb:v*p*d*dc*dsc*dp*ic02isc02ip00*
 .
 .
 .
+
+
 `FAQ criada em 25/09/23 por R.S`
