@@ -109,4 +109,4 @@
 ![image](https://user-images.githubusercontent.com/78883867/229386155-82e18a71-87d3-4618-8279-baddeccbb88d.png)
 
 
-### [VOLTAR AO INÍCIO](https://github.com/ElginDeveloperCommunity/Impressoras/wiki/i9---Windows-Prolific-2023/_edit#atualiza%C3%A7%C3%A3o-windows-prolific-elgin-i9--i9-full---passo-a-passo-completo)
+### [VOLTAR AO INÍCIO](https://github.com/ElginDeveloperCommunity/Impressoras/wiki/i9---Windows-Prolific-2023)
