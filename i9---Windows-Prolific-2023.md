@@ -16,7 +16,7 @@
 
 
 * 1.5 Na página que aparecer, se a checkbox `Mostrar hardware compatível` estiver selecionada, desmarque a checkbox.
-* 1.6 Na listbox `Fabricante` selecione `Prolific`, na listbox `Modelo` selecione `Prolific USB-to-Serial Comm Port. Versão: 3.8.40.0 [16/09/2022]` e clique em `Avançar` (**se não aparecer esse driver, pule para o [ITEM 2.6](https://github.com/ElginDeveloperCommunity/Impressoras/wiki/i9---Windows-Prolific-2023#2---teste-da-impressora-com-porta-com)
+* 1.6 Na listbox `Fabricante` selecione `Prolific`, na listbox `Modelo` selecione `Prolific USB-to-Serial Comm Port. Versão: 3.8.40.0 [16/09/2022]` e clique em `Avançar` (**se não aparecer esse driver, pule para o [ITEM 2.6](https://github.com/ElginDeveloperCommunity/Impressoras/wiki/i9---Windows-Prolific-2023#2---teste-da-impressora-com-porta-com)**)
 
 <img width='500px' src='https://user-images.githubusercontent.com/78883867/229385303-8e795233-d100-4f2f-ae14-2d6183c4be55.png' />
 
@@ -51,7 +51,7 @@
 ![image](https://user-images.githubusercontent.com/78883867/229385958-c6bd6bed-b212-4492-a0d7-27c3c944400b.png)
 
 
-**2.6 - Atenção! Caso não consiga localizar a impressora pelo Utility, utilizando o driver prolific, refaça o procedimento [do item 2](https://github.com/ElginDeveloperCommunity/Impressoras/wiki/i9---Windows-Prolific-2023#2---teste-da-impressora-com-porta-com)**
+**2.6 - Atenção! Caso não consiga localizar a impressora pelo Utility, utilizando o driver prolific, refaça o procedimento [do item 1.1 até o 1.5](https://github.com/ElginDeveloperCommunity/Impressoras/wiki/i9---Windows-Prolific-2023/_edit#1---atualizar-o-windows-prolific)** e na hora de selecionar o driver, selecione o driver da Microsoft conforme o print abaixo.
 
 ![image](https://github.com/ElginDeveloperCommunity/Impressoras/assets/19579349/548dbed3-0471-4481-a6df-694d32813d58)
 
