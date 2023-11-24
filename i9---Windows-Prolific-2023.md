@@ -51,7 +51,7 @@
 ![image](https://user-images.githubusercontent.com/78883867/229385958-c6bd6bed-b212-4492-a0d7-27c3c944400b.png)
 
 
-**2.6 - Atenção! Caso não consiga localizar a impressora pelo Utility, utilizando o driver prolific, refaça o procedimento [do item 1.1 até o 1.5](https://github.com/ElginDeveloperCommunity/Impressoras/wiki/i9---Windows-Prolific-2023/_edit#1---atualizar-o-windows-prolific)** e na hora de selecionar o driver, selecione o driver da Microsoft conforme o print abaixo.
+**2.6 - Atenção! Caso não consiga localizar a impressora pelo Utility, utilizando o driver prolific, refaça o procedimento [do item 1.1 até o 1.5](https://github.com/ElginDeveloperCommunity/Impressoras/wiki/i9---Windows-Prolific-2023#1---atualizar-o-windows-prolific)** e na hora de selecionar o driver, selecione o driver da Microsoft conforme o print abaixo.
 
 ![image](https://github.com/ElginDeveloperCommunity/Impressoras/assets/19579349/548dbed3-0471-4481-a6df-694d32813d58)
 
