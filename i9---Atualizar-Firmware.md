@@ -13,7 +13,7 @@ O primeiro passo é identificar qual o modelo da impressora, pois existe a i9 e 
 
 O jeito mais facil e seguro de identificar o modelo, é imprimindo um auto-teste na impressora. 
 
-Para isso, baixe e instale o utilitário da impressora [Clicando aqui!](https://github.com/ElginDeveloperCommunity/Impressoras/blob/master/Impressoras%20N%C3%A3o%20Fiscais/Elgin/i9/Utilit%C3%A1rios/ELGINUtilitySetup%20V1.2.2.24.exe)
+Para isso, baixe e instale o utilitário da impressora [Clicando aqui!](https://github.com/ElginDeveloperCommunity/Impressoras/blob/master/Impressoras%20N%C3%A3o%20Fiscais/Elgin/i9/Utilit%C3%A1rios/ELGINUtilitySetup%20V1.2.2.28.exe)
 
 Após a instalação, abra o utility, selecione a impressora e clique em Teste de Conexão
 
