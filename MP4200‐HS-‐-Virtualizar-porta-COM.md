@@ -51,5 +51,32 @@ Com essa junção, também foi unificado o utilitário, descontinuando o Bematec
 8 - Se o retorno for com sucesso, reinicie a impressora. Assim, a mesma estará configurada para comunicação via SERIAL
 
 
+## USB NATIVA
+
+1 - Baixe e instale o Utilitário para comunicação com a impressora (compativel com a i9 e MP4200 HS) cliquando aqui
+
+2 - Após baixar e instalar o utilitário, clique em "Adicionar Impressora", selecione "MP4200", deixe como "USB" e por ultimo clique em "OK"
+
+![image](https://github.com/ElginDeveloperCommunity/Impressoras/assets/19579349/5c4ac398-6bf1-4f59-9f41-df94c6dad9a8)
+
+3 - Clique em "Teste de conexão" e veja se a impressora retorna com sucesso a comunicação
+
+![image](https://github.com/ElginDeveloperCommunity/Impressoras/assets/19579349/f71bf4be-5caa-4afa-a530-a9f3d403aefb)
+
+4 - Em seguida, clique em "Definição de parâmetros" para acessar o menu
+
+![image](https://github.com/ElginDeveloperCommunity/Impressoras/assets/19579349/4f12328a-dc89-4399-8fa7-2e319a6b4ad7)
+
+5 - Clique nas setas de navegação do lado direito superior, e avance até a pagina "Outras Configurações"
+
+![image](https://github.com/ElginDeveloperCommunity/Impressoras/assets/19579349/42dfcb33-d8b8-4dfe-a5b6-96ee5987902f)
+
+6 - 6 - No campo "Config . USB" selecione a opção "USB" e em seguida clique em "Configuração"
+
+![image](https://github.com/ElginDeveloperCommunity/Impressoras/assets/19579349/11946eda-2d4a-40f1-845a-b53e09d64deb)
+
+7 - Se o retorno for com sucesso, reinicie a impressora. Assim, a mesma estará configurada para comunicação via USB NATIVA
+
+
 `FAQ criada em 03/24 por R.S`
 
