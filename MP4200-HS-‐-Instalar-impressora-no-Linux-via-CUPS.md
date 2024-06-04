@@ -2,7 +2,7 @@ Para instalar a impressora via CUPS no linux, é importante que a mesma esteja c
 
 Para atualizar o firmware da impressora, o mais indicado é que seja enviado para uma assistencia técnica. Mas caso queira arriscar por conta, [clique aqui](https://github.com/ElginDeveloperCommunity/Impressoras/tree/master/Impressoras%20N%C3%A3o%20Fiscais/Utilit%C3%A1rios%20Bematech/MP-4200%20HS/Firmware) e baixe o firmware.
 
-Para colocar a impressora HS como USB nativa, clique aqui!
+Para colocar a impressora HS como USB nativa, [clique aqui!](https://github.com/ElginDeveloperCommunity/Impressoras/wiki/MP4200%E2%80%90HS-%E2%80%90-Virtualizar-porta-COM#usb-nativa)
 
 Caso sua impressora já esteja atualizada e com USB nativa, siga os proximos passos...
 
