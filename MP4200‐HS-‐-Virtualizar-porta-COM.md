@@ -22,7 +22,7 @@ Com essa junção, também foi unificado o utilitário, descontinuando o Bematec
 
 ## VIRTUALIZAR A PORTA
 
-1 - Baixe e instale o Utilitário para comunicação com a impressora (compativel com a i9 e MP4200 HS) cliquando aqui
+1 - Baixe e instale o Utilitário para comunicação com a impressora (compatível com a i9 e MP4200 HS) clicando aqui
 
 2 - Após baixar e instalar o utilitário, clique em "Adicionar Impressora", selecione "MP4200", deixe como "USB" e por ultimo clique em "OK"
 
@@ -50,10 +50,12 @@ Com essa junção, também foi unificado o utilitário, descontinuando o Bematec
 
 8 - Se o retorno for com sucesso, reinicie a impressora. Assim, a mesma estará configurada para comunicação via SERIAL
 
+.
+.
 
 ## USB NATIVA
 
-1 - Baixe e instale o Utilitário para comunicação com a impressora (compativel com a i9 e MP4200 HS) cliquando aqui
+1 - Baixe e instale o Utilitário para comunicação com a impressora (compatível com a i9 e MP4200 HS) clicando aqui
 
 2 - Após baixar e instalar o utilitário, clique em "Adicionar Impressora", selecione "MP4200", deixe como "USB" e por ultimo clique em "OK"
 
