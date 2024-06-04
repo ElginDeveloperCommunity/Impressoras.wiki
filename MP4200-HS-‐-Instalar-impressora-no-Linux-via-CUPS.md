@@ -8,7 +8,7 @@ Caso sua impressora já esteja atualizada e com USB nativa, siga os proximos pas
 
 _ATENÇÃO! Nesse passo a passo foi utilizado o Linux Ubuntu 22.04 como exemplo. Pode ser que em outras versões, os comandos sejam um pouco diferentes para execução..._
 
-1 - Baixe e extraia o driver CUPS da impressora. 
+1 - Baixe e extraia o [driver CUPS](https://github.com/ElginDeveloperCommunity/Impressoras/blob/master/Impressoras%20N%C3%A3o%20Fiscais/Utilit%C3%A1rios%20Bematech/MP-4200%20HS/Drivers/linux/elgin_linux_driver_v1.2.5.zip) da impressora. 
 
 ![image](https://github.com/ElginDeveloperCommunity/Impressoras/assets/19579349/372614e0-4ad1-43c9-a48c-209a846910c5)
 
