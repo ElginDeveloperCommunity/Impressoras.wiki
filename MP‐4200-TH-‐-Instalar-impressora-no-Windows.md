@@ -1,3 +1,6 @@
+Olá parceiro Elgin Bematech, essa macro ensina como realizar a instalação das impressoras MP-4200 TH (serve também para o modelo MP-4200 ADV) via cabo de rede e também via USB
+
+
 ## Instalação via cabo USB
 
 1 - Para instalar a impressora no sistema operacional Windows, precisa baixar o [driver spooler](https://github.com/ElginDeveloperCommunity/Impressoras/blob/master/Impressoras%20N%C3%A3o%20Fiscais/Utilit%C3%A1rios%20Bematech/MP-4200%20TH/Drivers/Spooler_Bematech/DriverSpoolerGeralBematech_V5.0.0.4.zip)
@@ -53,7 +56,18 @@ _Atenção! A impressora precisa estar com o cabo de rede conectado, e na mesma 
 ![image](https://github.com/user-attachments/assets/07b5fb50-21e2-4cd4-b4db-5840e89ee6a0)
 
 
-## Possiveis erros ao realizar a impressão
+## Possiveis erros ao realizar a impressão via USB
+
+Caso não seja realizado a impressão no momento da pagina de testes, verifique os seguintes pontos
+
+* Verifique se possui papel na impressora
+* Verifique se a impressora esta ligada e se o cabo USB está conectado
+* Troque o cabo USB de porta no computador
+* Troque o cabo USB por um novo e confirme se o erro permanece
+* Remova tudo e faça uma nova instalação. Se persistir, faça o teste em um outro computador.
+
+
+## Possiveis erros ao realizar a impressão via REDE
 
 Caso não seja realizado a impressão no momento da pagina de testes, verifique os seguintes pontos
 
@@ -61,6 +75,7 @@ Caso não seja realizado a impressão no momento da pagina de testes, verifique 
 * Verifique se a impressora esta ligada e se o cabo de rede está conectado
 * Verifique se a impressora e o computador estão na mesma faixa de IP na rede
 * Abre o CMD no Windows e envie um comando "ping + IP" e verifique se há perdas no envio dos pacotes. Caso sim, pode ser algo relacionado ao ambiente de rede ou cabo com problemas. Aí precisa ser verificado com a infra do local.
+* * Remova tudo e faça uma nova instalação. Se persistir, faça o teste em um outro computador.
 
 
 `FAQ criada em 19/07/24 por R.S`
