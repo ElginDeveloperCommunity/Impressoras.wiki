@@ -7,7 +7,7 @@ Olá parceiro Elgin Bematech, essa macro ensina como realizar a instalação das
 
 ![image](https://github.com/user-attachments/assets/58c9750a-f0fa-4691-b036-5e1ea4d6676b)
 
-2 - extraia o arquivo, e execute como administrador a versão de acordo com o seu sistema operacional (X86 ou X64)
+2 - Extraia o arquivo, e execute como administrador a versão de acordo com o seu sistema operacional (X86 ou X64)
 
 3 - Ao abrir o instalador, clique em "Instalar". Em seguida, se a impressora estiver conectada ao PC como USB e sendo reconhecida corretamente, irá aparecer a imagem abaixo para instalar como interface USB. Basta clicar em "Instalar Impressora".
 
@@ -29,7 +29,7 @@ Olá parceiro Elgin Bematech, essa macro ensina como realizar a instalação das
 
 ![image](https://github.com/user-attachments/assets/58c9750a-f0fa-4691-b036-5e1ea4d6676b)
 
-2 - extraia o arquivo, e execute como administrador a versão de acordo com o seu sistema operacional (X86 ou X64)
+2 - Extraia o arquivo, e execute como administrador a versão de acordo com o seu sistema operacional (X86 ou X64)
 
 3 - Ao abrir o instalador, selecione o modelo da impressora, clique em "Continuar", selecione a opção "Ethernet" e em seguida "Localizar Impressora". 
 
