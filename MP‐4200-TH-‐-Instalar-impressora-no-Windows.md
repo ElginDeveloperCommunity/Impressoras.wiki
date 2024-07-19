@@ -1,4 +1,4 @@
-Olá parceiro Elgin Bematech, essa macro ensina como realizar a instalação das impressoras MP-4200 TH (serve também para o modelo MP-4200 ADV) via cabo de rede e também via USB
+Olá parceiro Elgin Bematech, essa macro ensina como realizar a instalação das impressoras MP-4200 TH (serve também para o modelo MP-4200 ADV) via [cabo de rede](https://github.com/ElginDeveloperCommunity/Impressoras/wiki/MP%E2%80%904200-TH-%E2%80%90-Instalar-impressora-no-Windows#instala%C3%A7%C3%A3o-via-rede) e também via [USB](https://github.com/ElginDeveloperCommunity/Impressoras/wiki/MP%E2%80%904200-TH-%E2%80%90-Instalar-impressora-no-Windows#instala%C3%A7%C3%A3o-via-cabo-usb). É possive também verificar os [possíveis erros](https://github.com/ElginDeveloperCommunity/Impressoras/wiki/MP%E2%80%904200-TH-%E2%80%90-Instalar-impressora-no-Windows#possiveis-erros-ao-realizar-a-impress%C3%A3o-via-usb) no momento de realizar a impressão.
 
 
 ## Instalação via cabo USB
