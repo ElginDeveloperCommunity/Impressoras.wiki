@@ -1,0 +1,45 @@
+## Instalação
+
+1 - Para instalar a impressora em rede no sistema operacional Windows, precisa baixar o [driver spooler](https://github.com/ElginDeveloperCommunity/Impressoras/blob/master/Impressoras%20N%C3%A3o%20Fiscais/Utilit%C3%A1rios%20Bematech/MP-4200%20TH/Drivers/Spooler_Bematech/DriverSpoolerGeralBematech_V5.0.0.4.zip)
+
+![image](https://github.com/user-attachments/assets/58c9750a-f0fa-4691-b036-5e1ea4d6676b)
+
+2 - extraia o arquivo, e execute como administrador a versão de acordo com o seu sistema operacional (X86 ou X64)
+
+3 - Ao abrir o instalador, selecione o modelo da impressora, clique em "Continuar", selecione a opção "Ethernet" e em seguida "Localizar Impressora". 
+
+_Atenção! A impressora precisa estar com o cabo de rede conectado, e na mesma faixa de IP da rede do computador para funcionar corretamente _
+
+![image](https://github.com/user-attachments/assets/6cff4d7b-9ba6-4f23-a7bd-725952995633)
+
+4 - Ao clicar em "Procurar", será localizado o IP da impressora. Basta clicar em "OK".
+
+     Caso queira alterar o IP da impressora, basta modificar ao lado direito, clicar em "Atualizar" e depois "OK".
+
+![image](https://github.com/user-attachments/assets/31f23224-ded5-4831-870b-f58ce00b64fd)
+
+5 - Após reconhecer o IP, basta clicar em "Instalar Impressora"
+
+![image](https://github.com/user-attachments/assets/d3683124-2c4e-4870-b885-5afe8c3c41ba)
+
+6 - Caso apareça essa mensagem, clique em "OK"
+
+![image](https://github.com/user-attachments/assets/06b75cf2-9c97-474b-8f8e-5d17dfc18140)
+
+7 - Ao finalizar, aparecerá uma mensagem para imprimir uma pagina de teste. Clique em "Sim" e confirme se a impressão foi realizada com sucesso.
+
+![image](https://github.com/user-attachments/assets/07b5fb50-21e2-4cd4-b4db-5840e89ee6a0)
+
+
+## Possiveis erros ao realizar a impressão
+
+Caso não seja realizado a impressão no momento da pagina de testes, verifique os seguintes pontos
+
+* Verifique se possui papel na impressora
+* Verifique se a impressora esta ligada e se o cabo de rede está conectado
+* Verifique se a impressora e o computador estão na mesma faixa de IP na rede
+* Abre o CMD no Windows e envie um comando "ping + IP" e verifique se há perdas no envio dos pacotes. Caso sim, pode ser algo relacionado ao ambiente de rede ou cabo com problemas. Aí precisa ser verificado com a infra do local.
+
+
+`FAQ criada em 19/07/24 por R.S`
+
