@@ -32,7 +32,7 @@
 
 ## 2 - Teste da Impressora com Porta COM
 
-2.1 - Abra o `Elgin Utility` que pode ser baixado [aqui](https://github.com/ElginDeveloperCommunity/Impressoras/tree/master/Impressoras%20N%C3%A3o%20Fiscais/Elgin/i9/Utilit%C3%A1rios)
+2.1 - Abra o `Elgin Utility` que pode ser baixado [aqui](https://github.com/ElginDeveloperCommunity/Impressoras/blob/master/Impressoras%20N%C3%A3o%20Fiscais/Utilit%C3%A1rios%20Elgin/i9/Utilit%C3%A1rios/ELGINUtilitySetup%20V1.2.2.28.exe)
 
 2.2 - Clique em `Adicionar Impressora`
 
