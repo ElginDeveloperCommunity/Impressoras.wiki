@@ -34,6 +34,9 @@
 
 2.1 - Abra o `Elgin Utility` que pode ser baixado [aqui](https://github.com/ElginDeveloperCommunity/Impressoras/blob/master/Impressoras%20N%C3%A3o%20Fiscais/Utilit%C3%A1rios%20Elgin/i9/Utilit%C3%A1rios/ELGINUtilitySetup%20V1.2.2.28.exe)
 
+![image](https://github.com/user-attachments/assets/a8bb669a-4fab-4de6-9f18-e98a3185a9cd)
+
+
 2.2 - Clique em `Adicionar Impressora`
 
 ![image](https://user-images.githubusercontent.com/78883867/229385854-623ad4d3-a40a-4f4f-bc88-d50ac4791d3e.png)
