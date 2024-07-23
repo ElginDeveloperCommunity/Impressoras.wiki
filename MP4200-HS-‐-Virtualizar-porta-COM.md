@@ -22,7 +22,10 @@ Com essa junção, também foi unificado o utilitário, descontinuando o Bematec
 
 ## VIRTUALIZAR A PORTA
 
-1 - Baixe e instale o Utilitário para comunicação com a impressora (compatível com a i9 e MP4200 HS) clicando aqui
+1 - Baixe e instale o Utilitário para comunicação com a impressora (compatível com a i9 e MP4200 HS) [clicando aqui!](https://github.com/ElginDeveloperCommunity/Impressoras/blob/master/Impressoras%20N%C3%A3o%20Fiscais/Utilit%C3%A1rios%20Bematech/MP-4200%20HS/Utilit%C3%A1rios/ELGINUtilitySetup%20V1.2.2.28.exe)
+
+![image](https://github.com/user-attachments/assets/1aef4965-071e-4c5d-8ec2-16a65de26913)
+
 
 2 - Após baixar e instalar o utilitário, clique em "Adicionar Impressora", selecione "MP4200", deixe como "USB" e por ultimo clique em "OK"
 
@@ -55,7 +58,9 @@ Com essa junção, também foi unificado o utilitário, descontinuando o Bematec
 
 ## USB NATIVA
 
-1 - Baixe e instale o Utilitário para comunicação com a impressora (compatível com a i9 e MP4200 HS) clicando aqui
+1 - Baixe e instale o Utilitário para comunicação com a impressora (compatível com a i9 e MP4200 HS) [clicando aqui!](https://github.com/ElginDeveloperCommunity/Impressoras/blob/master/Impressoras%20N%C3%A3o%20Fiscais/Utilit%C3%A1rios%20Bematech/MP-4200%20HS/Utilit%C3%A1rios/ELGINUtilitySetup%20V1.2.2.28.exe)
+
+![image](https://github.com/user-attachments/assets/1aef4965-071e-4c5d-8ec2-16a65de26913)
 
 2 - Após baixar e instalar o utilitário, clique em "Adicionar Impressora", selecione "MP4200", deixe como "USB" e por ultimo clique em "OK"
 
