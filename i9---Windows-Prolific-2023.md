@@ -26,6 +26,7 @@
 
 
 * 1.8 Agora no gerenciador de dispositivos a mensagem deveria mudar, mostrando a porta COM em que a impressora está conectada
+
 ![image](https://user-images.githubusercontent.com/78883867/229385364-cce71448-b0aa-452f-b874-a2c08e0e488f.png)
 
 
