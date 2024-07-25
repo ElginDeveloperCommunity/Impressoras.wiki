@@ -1,3 +1,5 @@
+## Instalação
+
 1 - Para realizar a instalação da impressora MP-4200 HS no Windows, será necessário baixar o driver dela [clicando aqui!](https://github.com/ElginDeveloperCommunity/Impressoras/blob/master/Impressoras%20N%C3%A3o%20Fiscais/Utilit%C3%A1rios%20Bematech/MP-4200%20HS/Drivers/Windows/ELGIN%20Printer%20Driver_v-1.8.0.exe.zip)
 
 ![image](https://github.com/user-attachments/assets/e2d2d18e-5b6b-47ca-9bd5-8f7521df0165)
@@ -29,5 +31,12 @@
 8 - Caso a impressão seja realizada, a instalação foi um sucesso! 
 
 9 - Caso tenha interesse em mudar a porta de comunicação com a impressora para USB ou SERIAL, [clique aqui!](https://github.com/ElginDeveloperCommunity/Impressoras/wiki/MP4200-HS-%E2%80%90-Virtualizar-porta-COM)
+.
+.
+## Possiveis erros na instalação
+* Entre o item 3 e o 4 acima, aparece para selecionar modelo e porta de instalação. Nesse caso a impressora não foi reconhecida. Verifique se a impressora esta ligada, troque o cabo USB de porta no PC, e se o erro persister, troque de cabo USB. 
+
+* Não sai a impressão. Verifique se a impressora possui papel, e se a tampa esta fechada corretamente. 
+
 
 `FAQ criada em 25/07/24 por R.S`
