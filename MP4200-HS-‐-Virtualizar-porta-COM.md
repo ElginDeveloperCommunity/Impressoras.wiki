@@ -11,7 +11,7 @@ Com essa junção, também foi unificado o utilitário, descontinuando o Bematec
 
 ## INSTALAÇÃO
 
-1 - [Clique Aqui](https://github.com/ElginDeveloperCommunity/Impressoras/blob/master/Impressoras%20N%C3%A3o%20Fiscais/Bematech/MP-4200%20HS/Drivers/ELGIN%20Printer%20Driver_v-1.7.7.exe) e baixe o driver Spooler da Bematech MP4200 HS
+1 - [Clique Aqui](https://github.com/ElginDeveloperCommunity/Impressoras/blob/master/Impressoras%20N%C3%A3o%20Fiscais/Utilit%C3%A1rios%20Bematech/MP-4200%20HS/Drivers/Windows/ELGIN%20Printer%20Driver_v-1.8.0.exe.zip) e baixe o driver Spooler da Bematech MP4200 HS
 
 ![image](https://github.com/ElginDeveloperCommunity/Impressoras/assets/19579349/7ab68b99-766d-44ca-812f-4cb823536918)
 
