@@ -1,4 +1,4 @@
-O Download do atualizador pode ser realizado [Clicando aqui](https://github.com/ElginDeveloperCommunity/Impressoras/raw/master/Impressoras%20N%C3%A3o%20Fiscais/Bematech/MP-4200%20TH/Firmware/MP-4200TH_ADV/Instalador_Gravador_MP4200_ADV_Cliente_Rev1.3.zip)
+O Download do atualizador pode ser realizado [Clicando aqui](https://github.com/ElginDeveloperCommunity/Impressoras/tree/master/Impressoras%20N%C3%A3o%20Fiscais/Utilit%C3%A1rios%20Bematech/MP-4200%20TH/Firmware/MP-4200TH_ADV)
 
 Antes de realizar a atualização, é necessário preparar o ambiente. Para isso, após instalar o atualizador é necessário instalar o driver.
 
