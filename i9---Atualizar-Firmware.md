@@ -33,9 +33,9 @@ A impressora irá imprimir o Auto Teste, e na linha onde está escrito "Firmware
 
 _**Atenção ao próximo passo, pois a tentativa de instalação do firmware errado irá corromper sua impressora de forma irrecuperável!!!**_
 
-Caso sua impressora esteja com o padrão de _**firmware CV1.XX.XX**_, o seu modelo é a _**i9 normal**_. Realizar o download do Firmware [Clicando Aqui!](https://github.com/ElginDeveloperCommunity/Impressoras/blob/master/Impressoras%20N%C3%A3o%20Fiscais/Elgin/i9/Firmware/FIRMWARE_ELGIN_I9ANTIGA_V1.3.44.zip)
+Caso sua impressora esteja com o padrão de _**firmware CV1.XX.XX**_, o seu modelo é a _**i9 normal**_. Realizar o download do Firmware [Clicando Aqui!](https://github.com/ElginDeveloperCommunity/Impressoras/blob/master/Impressoras%20N%C3%A3o%20Fiscais/Utilit%C3%A1rios%20Elgin/i9/Firmware/FIRMWARE_ELGIN_I9ANTIGA_V1.3.44.zip)
 
-Caso sua impressora esteja com o padrão de _**firmware CV2.XX.XX**_, o seu modelo é a _**i9 Full**_. Realizar o download do Firmware [Clicando Aqui!](https://github.com/ElginDeveloperCommunity/Impressoras/blob/master/Impressoras%20N%C3%A3o%20Fiscais/Elgin/i9/Firmware/FIRMWARE_ELGIN_I9FULL_V2.00.17.zip)
+Caso sua impressora esteja com o padrão de _**firmware CV2.XX.XX**_, o seu modelo é a _**i9 Full**_. Realizar o download do Firmware [Clicando Aqui!](https://github.com/ElginDeveloperCommunity/Impressoras/blob/master/Impressoras%20N%C3%A3o%20Fiscais/Utilit%C3%A1rios%20Elgin/i9/Firmware/FIRMWARE_ELGIN_I9FULL_V2.00.17.zip)
 
 Após identificar o modelo de sua impressora, e baixar a versão de firmware correspondente, vamos ao passo de atualização
 
