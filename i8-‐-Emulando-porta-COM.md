@@ -1,4 +1,8 @@
-O primeiro passo é baixar e instalar o driver da impressora [Clicando Aqui!](https://github.com/ElginDeveloperCommunity/Impressoras/blob/master/Impressoras%20N%C3%A3o%20Fiscais/Elgin/i8/Drivers/Elgin_i8_Windows_Driver_v7.1.7.zip)! Caso ja esteja instalada corretamente, pode avançar para o proximo passo!
+O primeiro passo é baixar e instalar o driver da impressora [clicando aqui!](https://github.com/ElginDeveloperCommunity/Impressoras/blob/master/Impressoras%20N%C3%A3o%20Fiscais/Utilit%C3%A1rios%20Elgin/i8/Drivers/Elgin_i8_Windows_Driver_v7.1.7.zip)! 
+
+![image](https://github.com/user-attachments/assets/658dbdb1-ee35-4172-8b8a-22b2617e81ed)
+
+Caso ja esteja instalada corretamente, pode avançar para o proximo passo!
 
 Após a instalação, a impressora deve aparecer como no print abaixo no gerenciador de dispositivos
 
