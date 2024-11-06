@@ -27,8 +27,8 @@ Antes de mais nada, vale reforçar que **<u>todas as impressoras Elgin Bematech 
 <br></br>
 <br></br>
 
-Caso tenha qualquer problema nessas implantações mesmo após ter validado esses itens, mande uma mensagem para [Richard Spanhol](https://wa.me/+5511987622112), [Thais Santos](https://wa.me/+5511986734693) ou [Marlon Muniz](https://wa.me/+5541996727740) e vamos te ajudar no que precisar.
+Caso tenha qualquer problema nessas implantações mesmo após ter validado esses itens, mande uma mensagem para nossa equipe de apoio às software houses [Aqui](https://wa.me/+5511998519559) (opção 3), e vamos te ajudar.
 <br></br>
 
 Abraço e até a próxima!  
-Elgin Developers Community
+Equipe Elgin
