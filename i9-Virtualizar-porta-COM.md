@@ -47,6 +47,7 @@ Esse passo a passo tem como intuito ajudar os clientes a configurar a impressora
 
 2.7 - Após reiniciar, abra o gerenciador de dispositivos e verifique se a sua impressora aparece em PORTAS COM E LPT, e confirme o número da porta que a mesma assumiu no gerenciador. Aparecendo, sua impressora está com a porta virtualizada!
 
+.
 
 ## 3 - MUDAR DE SERIAL VIRTUAL PARA USB
 
@@ -95,3 +96,5 @@ Esse passo a passo tem como intuito ajudar os clientes a configurar a impressora
 4.5 - Clique em `Imprimir página de teste`
 
 ![image](https://user-images.githubusercontent.com/78883867/229386155-82e18a71-87d3-4618-8279-baddeccbb88d.png)
+
+4.6 - Caso seja impresso, sua impressora esta funcionando corretamente. Caso apresente erro, remova os drivers e refaça os passos novamente! 
