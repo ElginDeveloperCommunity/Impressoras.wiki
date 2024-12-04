@@ -98,3 +98,7 @@ Esse passo a passo tem como intuito ajudar os clientes a configurar a impressora
 ![image](https://user-images.githubusercontent.com/78883867/229386155-82e18a71-87d3-4618-8279-baddeccbb88d.png)
 
 4.6 - Caso seja impresso, sua impressora esta funcionando corretamente. Caso apresente erro, remova os drivers e refaça os passos novamente! 
+
+.
+.
+`FAQ criada em 12/24 por R.S`
